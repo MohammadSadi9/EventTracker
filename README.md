@@ -111,6 +111,3 @@ The implementation of WorkManager for optional reminders was another valuable le
 
 Overall, EventTrack allowed me to combine user-centered design principles with practical Android development skills and gain a better understanding of the complete mobile application development process.
 
-## AI Assistance Acknowledgment
-
-Generative AI tools were used to assist with code troubleshooting, implementation examples, and organizing the project documentation and reflection. I reviewed the generated suggestions, worked through the application implementation, and am responsible for understanding, testing, and verifying the submitted work. AI assistance was used as a supporting resource rather than a replacement for my own learning and development work.
